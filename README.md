@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/cabecalho-estreito-dark.svg">
-  <source media="(max-width: 560px)" srcset="assets/cabecalho-estreito-light.svg">
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/cabecalho-estreito-dark.svg">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 900px)" srcset="assets/cabecalho-estreito-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cabecalho-dark.svg">
   <img src="assets/cabecalho-light.svg" alt="Hudson Coutinho. Desenvolvedor Full Stack | IA aplicada a Negócios. Aplicações web, APIs e dados, agentes de IA. Rio de Janeiro." width="850">
 </picture>
@@ -24,8 +24,8 @@ Mantenho as regras de negócio no servidor, escrevo testes automatizados, reviso
 
 <p>
 <picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/competencias-estreito-dark.svg">
-  <source media="(max-width: 560px)" srcset="assets/competencias-estreito-light.svg">
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/competencias-estreito-dark.svg">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 900px)" srcset="assets/competencias-estreito-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/competencias-dark.svg">
   <img src="assets/competencias-light.svg" alt="Front-end: TypeScript, React, Next.js, Vue, Nuxt, Vite, Tailwind CSS. Back-end: Python, FastAPI, Node.js, Fastify, APIs REST. Dados: PostgreSQL, SQLite, Prisma, Drizzle, Migrações versionadas, ETL. IA: Claude Code, Orquestração e governança de agentes, Escolha de modelo por custo e complexidade. Qualidade e segurança: GitHub Actions, Testes automatizados, CI, Trilha de auditoria, Controle de acesso por perfil, Login corporativo (OIDC). Plataformas: Docker, Linux, Android, Kotlin, Electron, Jetpack Compose." width="850">
 </picture>
@@ -89,8 +89,8 @@ Processo que classifica cada demanda, aciona só os especialistas necessários e
 
 <p>
 <picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/atividade-estreito-dark.svg">
-  <source media="(max-width: 560px)" srcset="assets/atividade-estreito-light.svg">
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/atividade-estreito-dark.svg">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 900px)" srcset="assets/atividade-estreito-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/atividade-dark.svg">
   <img src="assets/atividade-light.svg" alt="Painel de atividade no GitHub: total de contribuições nos últimos 12 meses, dias com contribuição, maior sequência de dias e gráfico diário das últimas 12 semanas." width="850">
 </picture>
